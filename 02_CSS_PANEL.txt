@@ -1,0 +1,167 @@
+/* HARAYA — supporting styles. Original Cormorant Garamond / Plus Jakarta Sans typography and palette are retained. */
+html { scroll-behavior: smooth; }
+body { overflow-x: hidden; }
+::selection { background: #DFCCB3; color: #261811; }
+
+.status-open { color: #477451 !important; }
+.status-open::before { content: ""; display: inline-block; width: 6px; height: 6px; margin: 0 6px 1px 0; border-radius: 50%; background: #5B9367; }
+.status-closed { color: #9A5D48 !important; }
+.status-closed::before { content: ""; display: inline-block; width: 6px; height: 6px; margin: 0 6px 1px 0; border-radius: 50%; background: #B8755C; }
+
+.zone-photo-frame { position: relative; isolation: isolate; }
+.zone-photo { display: block; transition: transform 650ms cubic-bezier(.2,.7,.2,1), filter 650ms ease; }
+.zone-photo-frame:hover .zone-photo { transform: scale(1.035); filter: saturate(1.04); }
+
+.reveal-on-scroll { opacity: 0; transform: translateY(18px); transition: opacity 700ms ease, transform 700ms cubic-bezier(.2,.7,.2,1); }
+.reveal-on-scroll.is-visible { opacity: 1; transform: translateY(0); }
+
+button, a, input, select { -webkit-tap-highlight-color: transparent; }
+button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible, summary:focus-visible { outline: 2px solid #8C6239; outline-offset: 3px; }
+
+@media (max-width: 640px) {
+  #cafeStatus { font-size: 9px; }
+  #trayDrawer { max-width: 100%; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
+  .reveal-on-scroll { opacity: 1; transform: none; }
+}
+
+
+
+/* HARAYA — Filipino Heritage / Modern Editorial visual system */
+:root{
+ --h-cacao:#39251d;--h-cacao-deep:#241711;--h-ivory:#f8f4eb;--h-beige:#e8d9c2;
+ --h-brass:#a77b50;--h-clay:#754638;--h-ink:#30231d;--h-muted:#75665a;
+}
+html{scroll-behavior:smooth;scroll-padding-top:88px}
+body{background:var(--h-ivory)!important;color:var(--h-ink)!important}
+::selection{background:#c9aa84;color:#241711}
+.brand-lockup{min-width:210px}
+.brand-logo{width:56px;height:56px;object-fit:cover;border-radius:50%;border:1px solid rgba(167,123,80,.45);box-shadow:0 5px 18px #39251d22}
+.brand-name{display:block}
+header{background:rgba(248,244,235,.94)!important;border-color:#d7c6ae!important;box-shadow:0 8px 28px #2417110b}
+header nav a{letter-spacing:.025em;position:relative}
+header nav a:after{content:"";position:absolute;left:0;right:100%;bottom:-7px;height:1px;background:var(--h-brass);transition:right .35s ease}
+header nav a:hover:after{right:0}
+
+/* Hero: layered textile texture + cinematic café photograph */
+#home{background:linear-gradient(110deg,rgba(36,23,17,.98) 0%,rgba(57,37,29,.94) 54%,rgba(57,37,29,.58) 100%),url('https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=2000&q=90') center/cover!important;isolation:isolate}
+#home:before{content:"";position:absolute;inset:0;z-index:-1;opacity:.19;pointer-events:none;background-image:repeating-linear-gradient(45deg,transparent 0 17px,rgba(232,217,194,.16) 18px,transparent 19px 35px),repeating-linear-gradient(-45deg,transparent 0 17px,rgba(232,217,194,.10) 18px,transparent 19px 35px);mask-image:linear-gradient(90deg,#000,transparent 90%)}
+#home:after{content:"";position:absolute;right:4.5%;top:12%;width:29%;height:76%;border:1px solid rgba(232,217,194,.38);border-radius:48% 48% 4px 4px;pointer-events:none;opacity:.65;background:linear-gradient(180deg,transparent,rgba(36,23,17,.24)),url('https://images.unsplash.com/photo-1445116572660-236099ec97a0?auto=format&fit=crop&w=900&q=85') center/cover;box-shadow:0 24px 70px #160d09aa;mask-image:linear-gradient(180deg,transparent 0%,#000 12%,#000 88%,transparent 100%)}
+#home h1{max-width:820px;text-wrap:balance;text-shadow:0 4px 35px #1a100c55}
+#home .max-w-\[1140px\]{position:relative;z-index:2}
+#home .rounded-full{transition:transform .3s ease,box-shadow .3s ease}
+#home a:hover{transform:translateY(-3px);box-shadow:0 12px 26px #170e0a35}
+@media(max-width:900px){#home:after{right:2%;width:31%;opacity:.23}#home .lg\:col-span-7{position:relative;z-index:2}}
+@media(max-width:640px){#home:after{display:none}#home{background-position:58% center!important}}
+
+/* Editorial section surfaces and Filipino craft-inspired borders */
+#zones{background:linear-gradient(135deg,#eee3d2,#e7d7c1)!important;position:relative;overflow:hidden}
+#zones:before,.contact-section:before{content:"";position:absolute;inset:14px;border:1px solid rgba(117,70,56,.22);pointer-events:none}
+#zones .max-w-\[1140px\],#about .max-w-\[1140px\]{position:relative;z-index:1}
+#zones h2,#about h2,#menu h2,#promos h2,#reserve h2,#faqs h2{letter-spacing:-.025em}
+#zones #zonePanel{background:rgba(250,247,240,.88)!important;border-color:#cbb99f!important;box-shadow:0 22px 55px #39251d12!important;border-radius:4px!important;position:relative}
+#zones #zonePanel:before{content:"";position:absolute;inset:10px;border:1px solid rgba(167,123,80,.24);pointer-events:none}
+.zone-photo-frame{border-radius:3px!important;border:7px solid #f8f4eb!important;box-shadow:0 14px 35px #39251d24}
+.zone-photo{transform:translate(var(--mx,0),var(--my,0)) scale(1.015);transition:transform .8s cubic-bezier(.2,.8,.2,1),filter .8s}
+.zone-photo-frame:hover .zone-photo{transform:translate(var(--mx,0),var(--my,0)) scale(1.07);filter:saturate(1.12) contrast(1.02)}
+#about{background:var(--h-ivory)!important}
+#about .bg-oat{background:linear-gradient(145deg,#f1e7d8,#e7d7c1)!important;border-color:#d4c1a7!important;border-radius:3px!important;box-shadow:0 18px 48px #39251d0d}
+#about .bg-white{border-radius:3px!important;border-color:#ded0bd!important}
+#menu{background:#f4eee4!important;position:relative}
+#menu:before{content:"";position:absolute;inset:0;opacity:.24;pointer-events:none;background-image:radial-gradient(#9b7955 0.6px,transparent .6px);background-size:13px 13px}
+#menu>.max-w-\[1140px\]{position:relative;z-index:1}
+#promos{background:linear-gradient(135deg,#39251d,#241711)!important;position:relative;overflow:hidden}
+#promos:after{content:"";position:absolute;inset:18px;border:1px solid rgba(232,217,194,.19);pointer-events:none}
+#promos>.max-w-\[1140px\]{position:relative;z-index:1}
+#promos h2,#promos h3{color:#f8f4eb!important}
+#reserve{background:#e8d9c2!important}
+#faqs{background:#f8f4eb!important}
+
+/* Cards, controls, and motion */
+#menu .rounded-2xl,#promos .rounded-2xl,#reserve .rounded-2xl{border-radius:4px!important;box-shadow:0 15px 38px #39251d12;transition:transform .35s ease,box-shadow .35s ease}
+#menu .rounded-2xl:hover,#promos .rounded-2xl:hover{transform:translateY(-5px);box-shadow:0 22px 44px #39251d20}
+button,a{transition-duration:.28s}
+button:active{transform:scale(.98)}
+.haraya-reveal{opacity:0;transform:translateY(28px);transition:opacity .85s cubic-bezier(.2,.7,.2,1),transform .85s cubic-bezier(.2,.7,.2,1);transition-delay:var(--reveal-delay,0ms)}
+.haraya-reveal.is-in{opacity:1;transform:translateY(0)}
+.reveal-on-scroll{opacity:1;transform:none}
+
+/* Contact: deep cacao with warm ivory type */
+.contact-section{padding:100px 0 92px;background:radial-gradient(ellipse at 85% 15%,#79583b55,transparent 36%),linear-gradient(125deg,#2b1a13,#493024 58%,#2d1c15);color:#f8f4eb;position:relative;isolation:isolate}
+.contact-section:after{content:"";position:absolute;right:-7%;top:6%;width:34vw;height:34vw;border:1px solid #c9a77a33;border-radius:50%;box-shadow:0 0 0 28px #c9a77a0b,0 0 0 58px #c9a77a08;z-index:-1}
+.contact-heading{max-width:700px;margin-bottom:46px}
+.contact-heading .eyebrow,.contact-kicker{font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:#d8b98e;font-weight:700}
+.contact-heading h2{font:600 clamp(42px,6vw,76px)/.98 'Cormorant Garamond',Georgia,serif;margin:16px 0 18px;color:#fbf5eb}
+.contact-heading h2 em{color:#d9bd99;font-weight:500}
+.contact-heading>p:last-child{max-width:540px;color:#d9cbbb;font-size:14px;line-height:1.9}
+.contact-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:20px}
+.contact-card{padding:34px;background:linear-gradient(145deg,#f8f1e6,#e9dcc9);color:#39251d;border:1px solid #d2b995;box-shadow:0 24px 55px #170e0a30;position:relative}
+.contact-card:before{content:"";position:absolute;inset:9px;border:1px solid #a77b503d;pointer-events:none}
+.contact-card h3{font:600 36px/1.1 'Cormorant Garamond',Georgia,serif;margin:12px 0 20px}
+.contact-address{font-size:14px;line-height:1.9;color:#665246}
+.contact-link{display:inline-flex;gap:18px;margin-top:18px;padding-bottom:6px;border-bottom:1px solid #a77b50;color:#754638;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.1em}
+.contact-hours{margin-top:36px;padding-top:18px;border-top:1px solid #cdb99d;display:grid;gap:7px}
+.contact-hours span,.contact-detail>span:first-child{font-size:10px;text-transform:uppercase;letter-spacing:.14em;color:#8b715c}
+.contact-hours strong{font:600 19px 'Cormorant Garamond',Georgia,serif}
+.contact-detail{display:grid;gap:6px;padding:14px 0;border-bottom:1px solid #d8c8b2}
+.contact-detail a{font-size:14px;font-weight:600;color:#39251d;overflow-wrap:anywhere}
+.contact-pending{font-size:13px;color:#806e5e}
+.contact-note{font-size:11px;line-height:1.8;color:#7a6859;margin-top:20px}
+
+/* Signature footer */
+.haraya-footer{background:#21140f;color:#f8f0e5;position:relative;overflow:hidden;padding:64px 0 22px}
+.haraya-footer:before{content:"";position:absolute;inset:12px;border:1px solid #b58b5c35;pointer-events:none}
+.haraya-footer:after{content:"";position:absolute;inset:22px;opacity:.14;pointer-events:none;background:repeating-linear-gradient(45deg,transparent 0 20px,#c7a77d 21px,transparent 22px 42px);mask-image:linear-gradient(90deg,#000,transparent 70%)}
+.footer-top{display:grid;grid-template-columns:1.5fr 1fr 1.2fr 1fr;gap:34px;padding-bottom:46px;position:relative;z-index:1}
+.footer-logo{width:94px;height:94px;object-fit:cover;border-radius:50%;border:1px solid #c7a77d88;box-shadow:0 10px 28px #0005}
+.footer-tagline{font:italic 21px/1.2 'Cormorant Garamond',serif;color:#e8d8c4;margin-top:15px}
+.footer-filipino{display:block;color:#c8a77d;font:italic 16px 'Cormorant Garamond',serif;margin-top:14px}
+.footer-column{display:flex;flex-direction:column;align-items:flex-start;gap:11px}
+.footer-column h4{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#c8a77d;margin-bottom:6px}
+.footer-column a,.footer-column p{font-size:12px;line-height:1.8;color:#dfd0be}
+.footer-column a:hover{color:#fff;text-decoration:underline;text-underline-offset:4px}
+.footer-small{font-size:10px!important;color:#a99580!important}
+.footer-bottom{border-top:1px solid #b58b5c33;padding-top:20px;display:flex;justify-content:space-between;gap:20px;color:#ad9b87;font-size:10px;line-height:1.7;position:relative;z-index:1}
+@media(max-width:800px){.contact-grid{grid-template-columns:1fr}.footer-top{grid-template-columns:1fr 1fr}}
+@media(max-width:540px){.footer-top{grid-template-columns:1fr;gap:28px}.footer-bottom{flex-direction:column}.contact-section{padding:72px 0}.contact-card{padding:26px 22px}.brand-logo{width:46px;height:46px}.brand-name .text-xl{font-size:18px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.haraya-reveal{opacity:1;transform:none}}
+
+
+
+    /* Custom subtle refinements for the editorial aesthetic */
+    body {
+      background-color: #FAF7F2;
+      color: #2C221E;
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+    }
+    .arch-card {
+      border-radius: 220px 220px 20px 20px;
+    }
+    .arch-inner {
+      border-radius: 206px 206px 14px 14px;
+    }
+    .tray-backdrop {
+      transition: opacity 0.25s ease;
+    }
+    .tray-panel {
+      transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .faq-content {
+      display: grid;
+      grid-template-rows: 0fr;
+      transition: grid-template-rows 0.25s ease-out;
+    }
+    .faq-item[data-open="true"] .faq-content {
+      grid-template-rows: 1fr;
+    }
+    .faq-icon {
+      transition: transform 0.25s ease;
+    }
+    .faq-item[data-open="true"] .faq-icon {
+      transform: rotate(45deg);
+    }
+  

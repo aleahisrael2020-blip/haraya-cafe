@@ -1,1 +1,1 @@
-# haraya-cafe
+Create a NEW CodePen Pen. Paste 01_HTML_PANEL.txt into HTML, 02_CSS_PANEL.txt into CSS, and 03_JS_PANEL.txt into JS. The HARAYA logo is embedded in the HTML. Tailwind and Google Fonts load from their CDNs. Do not overwrite the original Pen.
