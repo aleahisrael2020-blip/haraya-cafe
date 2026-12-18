@@ -164,4 +164,10 @@ button:active{transform:scale(.98)}
     .faq-item[data-open="true"] .faq-icon {
       transform: rotate(45deg);
     }
+
+    /* FIX: Promo titles on light cards */
+#promos .bg-white h3,
+#promos .bg-white h4 {
+  color: #39251D !important;
+}
   
