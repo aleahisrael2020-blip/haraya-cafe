@@ -94,9 +94,18 @@
 
   <main>
     <!-- 2. ASYMMETRIC EDITORIAL HERO -->
-    <section id="home" class="bg-espresso text-alabaster py-16 sm:py-20 lg:py-24 relative overflow-hidden">
-      <!-- Subtle ambient glow -->
-      <div class="pointer-events-none absolute -top-24 -left-24 w-96 h-96 rounded-full bg-caramel/15 blur-3xl"></div>
+      <section id="home" class="relative overflow-hidden min-h-screen flex items-center text-alabaster py-16 sm:py-20 lg:py-24">
+    <!-- Background Photo -->
+    <img src="./background.webp" alt="Haraya Café" class="absolute inset-0 w-full h-full object-cover z-0">
+    <!-- Dark Overlay para malinaw ang text -->
+    <div class="absolute inset-0 bg-black/40 z-[1]"></div>
+
+    <!-- Smoke Animation Wrapper -->
+    <div class="haraya-smoke-wrap" aria-hidden="true">
+      <div class="smoke-plume smoke-plume--1"></div>
+      <div class="smoke-plume smoke-plume--2"></div>
+      <div class="smoke-plume smoke-plume--3"></div>
+    </div>
 
       <div class="max-w-[1140px] mx-auto px-4 sm:px-6 grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-center relative z-10">
         <!-- Left Copy Column -->
